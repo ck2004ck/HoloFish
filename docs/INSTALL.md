@@ -13,10 +13,10 @@
 
 **完整安装会清除旧 Wi-Fi、设置、成长和蓝牙记忆。** 应用更新要求相同硬件、引导程序与分区布局，设备当前必须从 `app0` 启动。选择应用更新时关闭全片擦除，只写一个应用 BIN。使用过第三方 OTA 的 StickS3 可能从 `app1` 启动，须先确认所在槽位。两类固件选一套，应用地址请逐字核对为 **`0x10000`**。
 
-可用 Windows PowerShell 校验下载文件。对照 Release 中对应的 SHA256 JSON，检查 ZIP 的 `archive.sha256` 或 BIN 在 `files` 下的 `sha256`。
+GitHub 下载的 ZIP 实际保存为 `HoloFish-v1.4-full-0x0.zip` 或 `HoloFish-v1.4-app-0x10000.zip`。可用 Windows PowerShell 校验下载文件。对照 Release 中对应的 SHA256 JSON，检查 ZIP 的 `archive.sha256` 或 BIN 在 `files` 下的 `sha256`。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath './完整0x0固件_v1.4.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath './HoloFish-v1.4-full-0x0.zip'
 ```
 
 ## 2. 进入下载模式
